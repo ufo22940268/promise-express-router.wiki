@@ -1,0 +1,16 @@
+## PromiseRouter.js
+
+### getAsync(path, locals)
+
+- path - The path you want to register the router to. It's the same as the path in express router.
+- locals - The same as `res.locals`.
+
+__Example__
+
+```javascript
+const PromiseRouter = require('promise-express-router');
+promiseRouter.getAsync('/test', (req, locals) => {
+  return Promise.resolve({name: 'lilei'});
+});
+```
+
