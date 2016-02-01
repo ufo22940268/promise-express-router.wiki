@@ -14,3 +14,7 @@ promiseRouter.getAsync('/test', (req, locals) => {
 });
 ```
 
+### postAsync(path, locals)
+
+The same as `getAsync`, but to process `POST` request.
+
