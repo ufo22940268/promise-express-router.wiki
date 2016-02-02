@@ -14,6 +14,14 @@ promiseRouter.getAsync('/test', (req, locals) => {
 });
 ```
 
+- Route with middleware
+```javascript
+promiseRouter.getAsync('/test', middleware1, middleware2, (req, locals) => {
+  return Promise.resolve({name: 'lilei'});
+});
+
+```
+
 ### postAsync(path, locals)
 
 The same as `getAsync`, but to process `POST` request.
