@@ -1,9 +1,10 @@
 ## PromiseRouter.js
 
-### getAsync(path, locals)
+### getAsync(path,[...middleware], locals)
 
-- path - The path you want to register the router to. It's the same as the path in express router.
-- locals - The same as `res.locals`.
+- `path` - The path you want to register the router to. It's the same as the path in express router.
+- `locals` - The same as `res.locals`.
+- `middleware` - Express middleware.
 
 __Example__
 
