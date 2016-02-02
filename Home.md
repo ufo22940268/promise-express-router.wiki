@@ -27,3 +27,12 @@ promiseRouter.getAsync('/test', middleware1, middleware2, (req, locals) => {
 
 The same as `getAsync`, but to process `POST` request.
 
+### toExpressRouter()
+Export to express router.
+
+```javascript
+const app = require('express')();
+const PromiseRouter = require('promise-express-router');
+const promiseRouter = new PromiseRouter();
+app.use(promiseRouter.toExpressRouter());
+```
